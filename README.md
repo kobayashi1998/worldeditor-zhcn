@@ -1,7 +1,7 @@
 # worldeditor-zhcn
 适用于《魔兽争霸 III：重制版》地图编辑器（World Editor）的纯净汉化补丁。
 ## 下载渠道
-[直接下载](https://worldeditor.cn/wc3-editor-zhcn-0.6.0.zip)
+[直接下载](https://worldeditor.cn/wc3-editor-zhcn-0.6.1.zip)
 [Github 下载](https://github.com/kobayashi1998/worldeditor-zhcn/releases)
 
 ## 使用说明
